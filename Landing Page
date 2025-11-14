@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fahreza Rahman — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Fahreza Rahman</h1>
+    <p>Personal Website & Portfolio</p>
+</header>
+
+<section class="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m Fahreza, an enthusiastic and motivated professional seeking opportunities in international workplaces. I enjoy learning, improving, and contributing to global teams.</p>
+</section>
+
+<section class="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Communication & Teamwork</li>
+        <li>Problem Solving</li>
+        <li>Technical Understanding</li>
+        <li>Adaptability</li>
+    </ul>
+</section>
+
+<section class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:fahreza@example.com">fahreza@example.com</a></p>
+    <p>GitHub: <a href="https://github.com/fahrezarahman">github.com/fahrezarahman</a></p>
+</section>
+
+<footer>
+    <p>© 2025 Fahreza Rahman</p>
+</footer>
+
+</body>
+</html>
